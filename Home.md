@@ -1,5 +1,3 @@
-# Welcome to the DSF_Notebook wiki!
+# DSF Notebook
 
-DSF notebook 
-
-[Data7 Intro to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
+The purpose of this DSF Learning and Application Notebook is to report each week what new skills and concepts I learned about, how these are helpful or beneficial to my particular projects, department, and research, and what challenges do they present.
