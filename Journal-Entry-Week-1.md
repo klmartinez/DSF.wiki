@@ -1,9 +1,6 @@
-# 08/31/2022
-
 The aim of this first entry is to provide a brief introduction to my research as well as what I hope to achieve and improve on in my research through participating in DSF.
 
-A brief presentation of my DSF introduction can be found [here](https://github.com/klmartinez/DSF/blob/55ef0962b095d851328df585b66a4de6642b0b01/klmartinez-dsf-introduction.pptx
-).
+A brief presentation of my DSF introduction can be found [here](https://github.com/klmartinez/DSF/blob/02184ca04e262f35802c5bb5750b8fac55381e3f/klmartinez-dsf-introduction.pdf).
 
 In summary, I work as a Postdoctoral Research Associate in the Karnes Laboratory in the College of Pharmacy at the University of Arizona. My research includes identifying genetic factors that underlie complex disease and adverse drug reactions. 
 
