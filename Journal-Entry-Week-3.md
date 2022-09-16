@@ -10,6 +10,8 @@ I found the first article to be particularly helpful as it recounted the experie
 
 This has prompted to create my own table on what I am doing now, and where I want to end up:
 
+![pesonal-goals-table](https://user-images.githubusercontent.com/48601430/190790737-091b02e6-1ceb-4987-b444-d0867979fb9d.png)
+
 This week was also our first week of [FOSS](https://cyverse-learning-materials.github.io/foss/schedule/) where we covered the topic of [Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/) and were also provided links detailing [CyVerse's cyberinfrastructure](https://learning.cyverse.org/what_is_cyverse/). I appreciated the conversations on the 6 Pillars of Open Science (1. open access publications, 2. open data, 3. open methodoloy, 4. open education resources, 5. open sources software, and 6. open peer review) as well as the conversations on why Open Science matters in education, research, and society. 
 
 During this first FOSS meeting I was also introduced to [HackMD](https://hackmd.io/?nav=overview) which is a realtime, multi-platform collaborative markdown knowledge base. Our notes from the first meeting can be found [here](https://hackmd.io/PSRsF3skSNSfxvBoXGtERw?both).
