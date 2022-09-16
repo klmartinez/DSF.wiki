@@ -4,11 +4,7 @@ This week for Journal Club we read and discussed the following articles:
 2. [Ten Simple Rules for Cultivating Open Science and Collaborative R&D](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003244)
 3. [Ten Simple Rules for Getting Help from Online Scientific Communities](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002202)
 
-I found the first article to be particularly helpful as it recounted the experience a lab had in developing Open Science infrastructure in their own lab as well as detailing the specific steps they took. I found Table 1 especially useful:
-
-![image](https://user-images.githubusercontent.com/48601430/190747651-43e5e733-c067-400f-ba80-60147f2691eb.png)
-
-This has prompted to create my own table on what I am doing now, and where I want to end up:
+I found the first article to be particularly helpful as it recounted the experience a lab had in developing Open Science infrastructure in their own lab as well as detailing the specific steps they took. I found Table 1 especially useful and inspired me to replicate this table for myself and my own goals:
 
 ![pesonal-goals-table](https://user-images.githubusercontent.com/48601430/190790737-091b02e6-1ceb-4987-b444-d0867979fb9d.png)
 
