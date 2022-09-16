@@ -17,3 +17,4 @@ Other useful links:
 * [UA link for NIH Data Management and Sharing Policy (2023)](https://data.library.arizona.edu/data-management/nih-data-management-sharing-policy-2023)
 * [List of predatory journals](https://beallslist.net/)
 * Radiolab episode [40,000 Recipes for Murder](https://radiolab.org/episodes/40000-recipes-murder) which provides an example of the negative aspects of open science where providing unfettered access to data and software can lead to people misusing this information for nefarious ends. 
+* [Data7 Exploratory Data Analysis In Python Book by Greg Chism](https://gchism94.github.io/Data7_EDA_In_Python_Book/)
