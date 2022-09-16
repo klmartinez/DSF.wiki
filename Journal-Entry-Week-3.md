@@ -10,8 +10,12 @@ I found the first article to be particularly helpful as it recounted the experie
 
 This has prompted to create my own table on what I am doing now, and where I want to end up:
 
-This week was our first week of [FOSS](https://cyverse-learning-materials.github.io/foss/schedule/) where we covered the topic of [Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/) and were also provided links detailing [CyVerse's cyberinfrastructure](https://learning.cyverse.org/what_is_cyverse/). I appreciated the conversations on the 6 Pillars of Open Science (1. open access publications, 2. open data, 3. open methodoloy, 4. open education resources, 5. open sources software, and 6. open peer review) as well as the conversations on why Open Science matters in education, research, and society. 
+This week was also our first week of [FOSS](https://cyverse-learning-materials.github.io/foss/schedule/) where we covered the topic of [Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/) and were also provided links detailing [CyVerse's cyberinfrastructure](https://learning.cyverse.org/what_is_cyverse/). I appreciated the conversations on the 6 Pillars of Open Science (1. open access publications, 2. open data, 3. open methodoloy, 4. open education resources, 5. open sources software, and 6. open peer review) as well as the conversations on why Open Science matters in education, research, and society. 
 
 During this first FOSS meeting I was also introduced to [HackMD](https://hackmd.io/?nav=overview) which is a realtime, multi-platform collaborative markdown knowledge base. Our notes from the first meeting can be found [here](https://hackmd.io/PSRsF3skSNSfxvBoXGtERw?both).
 
-UA link for [NIH Data Management and Sharing Policy (2023)](https://data.library.arizona.edu/data-management/nih-data-management-sharing-policy-2023)
+Other useful links:
+
+* [UA link for NIH Data Management and Sharing Policy (2023)](https://data.library.arizona.edu/data-management/nih-data-management-sharing-policy-2023)
+* [List of predatory journals](https://beallslist.net/)
+* Radiolab episode [40,000 Recipes for Murder](https://radiolab.org/episodes/40000-recipes-murder) which provides an example of the negative aspects of open science where providing unfettered access to data and software can lead to people misusing this information for nefarious ends. 
