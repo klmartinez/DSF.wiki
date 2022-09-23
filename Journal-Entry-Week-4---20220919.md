@@ -1,3 +1,9 @@
+This week we continued our discussion of Open Science as well as introduced the topic of [project management](https://cyverse-learning-materials.github.io/foss/02_project_management/#zoom-info). 
+
+As part of our group challenge we were tasked in creating a GitHup Repository for a project we will be working during our DSF and FOSS experience. This repository can be found [here]().
+
+I also worked on creating a draft of a Data Management and Sharing Plan that can also be found in the repository linked above. 
+
 Useful links:
 
 * [Notes](https://hackmd.io/HsUDZxriT2SFBuCyok1k3A) from this week's FOSS.
