@@ -7,3 +7,4 @@ Useful links:
 * [University of Arizona PMP prep](https://ce.arizona.edu/classes/fundamentals-project-management-pmp-exam-prep)
 * [UA Data Organization examples](https://data.library.arizona.edu/data-management/best-practices/data-project-organization)
 * [NIH Data Management and Sharing Policy (2023)](https://data.library.arizona.edu/data-management/nih-data-management-sharing-policy-2023) 
+* FOSS Homework: https://cyverse-learning-materials.github.io/cyverse_mooc/#downloads-access-and-services
