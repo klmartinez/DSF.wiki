@@ -10,3 +10,4 @@ Useful links:
 * [FOSS Homework](https://cyverse-learning-materials.github.io/cyverse_mooc/#downloads-access-and-services)
 * [MkDocs](https://www.mkdocs.org/)
 * [DMPTool](https://dmptool.org/)
+* [Federated learning](https://ai.googleblog.com/2017/04/federated-learning-collaborative.html)
