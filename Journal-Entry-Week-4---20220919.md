@@ -8,3 +8,4 @@ Useful links:
 * [UA Data Organization examples](https://data.library.arizona.edu/data-management/best-practices/data-project-organization)
 * [NIH Data Management and Sharing Policy (2023)](https://data.library.arizona.edu/data-management/nih-data-management-sharing-policy-2023) 
 * [FOSS Homework](https://cyverse-learning-materials.github.io/cyverse_mooc/#downloads-access-and-services)
+* [MkDocs](https://www.mkdocs.org/)
