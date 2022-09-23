@@ -5,4 +5,5 @@ Useful links:
 * [Example Governance Documents](https://zenodo.org/record/3839120#.YyzrzUzMJD-)
 * [Sahneh & Balk et al. (2020)](https://doi.org/10.1371/journal.pcbi.1008879) Ten simple rules to cultivate transdisciplinary collaboration in data science, discuss the interactions amongst teams of diverse researchers.
 * [University of Arizona PMP prep](https://ce.arizona.edu/classes/fundamentals-project-management-pmp-exam-prep)
-* [UA Data Organization examples](https://data.library.arizona.edu/data-management/best-practices/data-project-organization) 
+* [UA Data Organization examples](https://data.library.arizona.edu/data-management/best-practices/data-project-organization)
+* [NIH Data Management and Sharing Policy (2023)](https://data.library.arizona.edu/data-management/nih-data-management-sharing-policy-2023) 
