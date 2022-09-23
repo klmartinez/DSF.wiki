@@ -1,6 +1,6 @@
 This week we continued our discussion of Open Science as well as introduced the topic of [project management](https://cyverse-learning-materials.github.io/foss/02_project_management/#zoom-info). 
 
-As part of our group challenge we were tasked in creating a GitHup Repository for a project we will be working during our DSF and FOSS experience. This repository can be found [here]().
+As part of our group challenge we were tasked in creating a GitHup Repository for a project we will be working on during our DSF and FOSS experience. This repository can be found [here](https://github.com/klmartinez/abo-allofus-phewas/blob/main/README.md). However, this repository is currently set to private as we are communicating with the *All of Us* Research Program to determine how much data, results, and code we will be able to share. 
 
 I also worked on creating a draft of a Data Management and Sharing Plan that can also be found in the repository linked above. 
 
