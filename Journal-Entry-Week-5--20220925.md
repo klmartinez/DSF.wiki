@@ -4,3 +4,5 @@ As part of our group challenge we were tasked to create and launch a Jupyter not
 
  Useful links:
 * [paperswithcode](https://paperswithcode.com/)
+* [SchemaVsOntology](https://www.w3.org/wiki/SchemaVsOntology)
+* [metadata](https://howtofair.dk/how-to-fair/metadata/)
