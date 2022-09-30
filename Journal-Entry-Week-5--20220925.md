@@ -7,3 +7,4 @@ As part of our group challenge we were tasked to create and launch a Jupyter not
 * [SchemaVsOntology](https://www.w3.org/wiki/SchemaVsOntology)
 * [metadata](https://howtofair.dk/how-to-fair/metadata/)
 * [Licensing FAIR Data for Reuse](https://direct.mit.edu/dint/article/2/1-2/199/10013/Licensing-FAIR-Data-for-Reuse)
+* [Data Learning Resources](https://www.sesync.org/resources/data-learning-resources-0)
