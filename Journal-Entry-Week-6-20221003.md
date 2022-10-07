@@ -22,3 +22,4 @@ Useful Links:
 * [Jupyter Book](https://jupyterbook.org/en/stable/web/index.html)
 * [Documentation System](https://documentation.divio.com/)
 * [GitHub pages](https://github.com/academicpages/academicpages.github.io)
+* [Professional website example](https://www.michaelc-m.com/)
