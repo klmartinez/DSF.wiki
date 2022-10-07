@@ -12,6 +12,8 @@ During our weekly challenge we were asked to review a Data Science Fellows Fall 
 
 With respect to FOSS, here are this week's [lesson's plan](https://cyverse-learning-materials.github.io/foss/04_documentation_communication/), [HackMD notes](https://hackmd.io/wLoY5AMnTYixqHjNIUWcJw), and [video recording](https://www.youtube.com/watch?v=UQZseJjR_OI). We primarily focused on Documentation and Communication which I found very informative, but there isn't a way for me to implement these best practices in our own lab due to not everyone having the same level of computer literacy. 
 
+As part of FOSS, I also learned how to create a website from GitHub. My professional website can now be found at https://klmartinez.github.io/.
+
 Ideally, I think our lab would benefit from a lab website that hosts documents such as a governance document, and I believe me would benefit from communicating on SLACK. 
 
 Useful Links:
