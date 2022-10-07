@@ -1,3 +1,15 @@
+As part of Journal Club we discussed the topic of lab contracts with the following readings:
+* [How to grow a healthy lab](https://www.nature.com/articles/d41586-018-05142-9)
+* [Notes on our lab Code of Conduct - C. Titus Brown](http://ivory.idyll.org/blog/2016-notes-on-lab-coc.html)
+* [Write or Choose a Code of Conduct - Mozilla](https://mozilla.github.io/open-leadership-training-series/articles/building-communities-of-contributors/write-a-code-of-conduct/)
+* [GenoPhenoEnvo Governance and Operations Manual](https://zenodo.org/record/3839120#.YzcUU3bMJD9)
+* [Lab Social Contract - Schloss Lab](https://www.schlosslab.org/lab_business/social_contract.html)
+* [What Is A RACI Chart?](https://www.forbes.com/advisor/business/raci-chart/)
+
+I found that the [GenoPhenoEnvo Governance and Operations Manual](https://zenodo.org/record/3839120#.YzcUU3bMJD9) and the [Lab Social Contract - Schloss Lab](https://www.schlosslab.org/lab_business/social_contract.html) to be most helpful and are documents I wish our own lab would do to make expectations more clear. 
+
+
+
 Useful Links:
 
 * [Cookiecutter Data Science](https://drivendata.github.io/cookiecutter-data-science/#getting-started)
