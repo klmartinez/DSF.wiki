@@ -8,6 +8,8 @@ As part of Journal Club we discussed the topic of lab contracts with the followi
 
 I found that the [GenoPhenoEnvo Governance and Operations Manual](https://zenodo.org/record/3839120#.YzcUU3bMJD9) and the [Lab Social Contract - Schloss Lab](https://www.schlosslab.org/lab_business/social_contract.html) to be most helpful and are documents I wish our own lab would do to make expectations more clear. 
 
+During our weekly challenge we were asked to review a Data Science Fellows Fall 2022 Expectations Agreement and to add any of our own edits or make comments on it. Generally speaking, we had thoughts about having expectations be made more clear and all DSF documentation (including schedules, assigned readings, assigned "homeworks", lecture slides, etc.) be easily accessible on some sort of centralized website or GitHub repo. 
+
 With respect to FOSS, here are this week's [lesson's plan](https://cyverse-learning-materials.github.io/foss/04_documentation_communication/), [HackMD notes](https://hackmd.io/wLoY5AMnTYixqHjNIUWcJw), and [video recording](https://www.youtube.com/watch?v=UQZseJjR_OI). We primarily focused on Documentation and Communication which I found very informative, but there isn't a way for me to implement these best practices in our own lab due to not everyone having the same level of computer literacy. 
 
 Ideally, I think our lab would benefit from a lab website that hosts documents such as a governance document, and I believe me would benefit from communicating on SLACK. 
