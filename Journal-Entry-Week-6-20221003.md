@@ -21,3 +21,4 @@ Useful Links:
 * [Soteria](https://github.com/klmartinez/DSF/wiki/Journal-Entry-Week-6-20221003/_edit)
 * [Jupyter Book](https://jupyterbook.org/en/stable/web/index.html)
 * [Documentation System](https://documentation.divio.com/)
+* [GitHub pages](https://github.com/academicpages/academicpages.github.io)
