@@ -1,0 +1,8 @@
+Journal Club readings: 
+* [Version Control Best Practices](https://www.git-tower.com/blog/version-control-best-practices/)
+* [Version Control for Research Projects](https://researchdata.wisc.edu/news/version-control-for-research-projects/) 
+
+Useful links:
+
+* 
+* 
