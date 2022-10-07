@@ -8,7 +8,7 @@ As part of Journal Club we discussed the topic of lab contracts with the followi
 
 I found that the [GenoPhenoEnvo Governance and Operations Manual](https://zenodo.org/record/3839120#.YzcUU3bMJD9) and the [Lab Social Contract - Schloss Lab](https://www.schlosslab.org/lab_business/social_contract.html) to be most helpful and are documents I wish our own lab would do to make expectations more clear. 
 
-With respect to FOSS, here are this week's [lesson's plan]()https://cyverse-learning-materials.github.io/foss/04_documentation_communication/), [HackMD notes](https://hackmd.io/wLoY5AMnTYixqHjNIUWcJw), and [video recording](https://www.youtube.com/watch?v=UQZseJjR_OI).
+With respect to FOSS, here are this week's [lesson's plan](https://cyverse-learning-materials.github.io/foss/04_documentation_communication/), [HackMD notes](https://hackmd.io/wLoY5AMnTYixqHjNIUWcJw), and [video recording](https://www.youtube.com/watch?v=UQZseJjR_OI).
 
 Useful Links:
 
