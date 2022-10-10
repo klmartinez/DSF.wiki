@@ -4,5 +4,5 @@ Journal Club readings:
 
 Useful links:
 
-* 
+* [GitHub Education](https://education.github.com/)
 * 
