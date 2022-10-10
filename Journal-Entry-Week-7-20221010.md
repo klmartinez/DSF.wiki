@@ -5,4 +5,4 @@ Journal Club readings:
 Useful links:
 
 * [GitHub Education](https://education.github.com/)
-* 
+* [Introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
