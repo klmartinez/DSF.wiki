@@ -7,3 +7,4 @@ Useful links:
 * [GitHub Education](https://education.github.com/)
 * [Introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
 * [The Command Line Interface Shell](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
+* [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
