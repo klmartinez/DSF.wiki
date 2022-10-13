@@ -2,6 +2,10 @@ Journal Club readings:
 * [Version Control Best Practices](https://www.git-tower.com/blog/version-control-best-practices/)
 * [Version Control for Research Projects](https://researchdata.wisc.edu/news/version-control-for-research-projects/) 
 
+For Foss: 
+[Lesson notes](https://cyverse-learning-materials.github.io/foss/05_version_control/)
+[HackMD notes]()
+
 Useful links:
 
 * [GitHub Education](https://education.github.com/)
