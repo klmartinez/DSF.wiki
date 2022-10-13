@@ -3,8 +3,8 @@ Journal Club readings:
 * [Version Control for Research Projects](https://researchdata.wisc.edu/news/version-control-for-research-projects/) 
 
 For Foss: 
-[Lesson notes](https://cyverse-learning-materials.github.io/foss/05_version_control/)
-[HackMD notes]()
+* [Lesson notes](https://cyverse-learning-materials.github.io/foss/05_version_control/)
+* [HackMD notes]()
 
 Useful links:
 
