@@ -4,7 +4,8 @@ Journal Club readings:
 
 For Foss: 
 * [Lesson notes](https://cyverse-learning-materials.github.io/foss/05_version_control/)
-* [HackMD notes]()
+* [HackMD notes](https://hackmd.io/VpsDJyw9Sp2AmYSWJ0RIrA?both)
+* [Verson Control with Git Lesson](https://swcarpentry.github.io/git-novice/)
 
 Useful links:
 
