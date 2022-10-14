@@ -11,6 +11,7 @@ I found the FOSS lesson on git and version control incredibly useful. I had only
 
 Useful links:
 
+* An article I found to help me make better to read coded: [The Flawless Pipes of Python/ Pandas](https://towardsdatascience.com/the-flawless-pipes-of-python-pandas-30f3ee4dffc2)
 * [Python Resources & Books](https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language)
    * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/) -> This book will be incredibly useful as I am trying to run a multinomial logistic regression using Python. 
 * [GitHub Education](https://education.github.com/)
