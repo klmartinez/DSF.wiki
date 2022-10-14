@@ -7,10 +7,12 @@ For Foss:
 * [HackMD notes](https://hackmd.io/VpsDJyw9Sp2AmYSWJ0RIrA?both)
 * [Verson Control with Git Lesson](https://swcarpentry.github.io/git-novice/)
 
+I found the FOSS lesson on git and version control incredibly useful. I had only used git through GitHub but didn't understand that you could use install the git software on almost any platform. I think this will be very helpful for when I am writing code and trying to get programs to work so that I can backtrack when things end up breaking or not working. The lesson also highlighted the point that the notes you add when committing is what makes version control so useful. 
+
 Useful links:
 
 * [Python Resources & Books](https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language)
-   * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/)
+   * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/) -> This book will be incredibly useful as I am trying to run a multinomial logistic regression using Python. 
 * [GitHub Education](https://education.github.com/)
 * [Introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
 * [The Command Line Interface Shell](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
