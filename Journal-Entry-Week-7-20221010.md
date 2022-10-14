@@ -10,6 +10,7 @@ For Foss:
 Useful links:
 
 * [Python Resources & Books](https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language)
+   * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/)
 * [GitHub Education](https://education.github.com/)
 * [Introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
 * [The Command Line Interface Shell](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
