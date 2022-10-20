@@ -25,3 +25,4 @@ Something I was introduced to in FOSS was the idea of package managers to make s
 Useful links:
 * [Setting up git authentication using ssh](https://swcarpentry.github.io/git-novice/07-github/index.html)
 * [Reproducibility vs. Replicability: A Brief History of a Confused Terminology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5778115/)
+* [F*** workflows: when parts of FAIR are missing](https://arxiv.org/pdf/2209.09022.pdf)
