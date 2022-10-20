@@ -19,6 +19,7 @@ The updated R code can be found [here](https://github.com/klmartinez/DSF_Intro_R
 For FOSS:
 * [HackMD notes](https://hackmd.io/6qaR-3ABTzq-8iOc_cjfYQ)
 * [Lecture notes](https://cyverse-learning-materials.github.io/foss/06_reproducibility_i/)
+* [Capstone Project Overview](https://cyverse-learning-materials.github.io/foss/final_project/overview/)
 
 Something I was introduced to in FOSS was the idea of package managers to make sure that I have documented the primary software and dependencies and their versions. I need to look into this more and incorporate this into my daily habits. 
 
