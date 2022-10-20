@@ -15,3 +15,10 @@ For this week's group challenge we did the following:
 6. Saved a new dataset to the output folder in Cyverse
 
 The updated R code can be found [here](https://github.com/klmartinez/DSF_Intro_R/blob/main/IntroR.R).
+
+For FOSS:
+* [HackMD notes](https://hackmd.io/6qaR-3ABTzq-8iOc_cjfYQ)
+* [Lecture notes](https://cyverse-learning-materials.github.io/foss/06_reproducibility_i/)
+
+Useful links:
+* [Setting up git authentication using ssh](https://swcarpentry.github.io/git-novice/07-github/index.html)
