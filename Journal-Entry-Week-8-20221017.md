@@ -20,6 +20,8 @@ For FOSS:
 * [HackMD notes](https://hackmd.io/6qaR-3ABTzq-8iOc_cjfYQ)
 * [Lecture notes](https://cyverse-learning-materials.github.io/foss/06_reproducibility_i/)
 
+Something I was introduced to in FOSS was the idea of package managers to make sure that I have documented the primary software and dependencies and their versions. 
+
 Useful links:
 * [Setting up git authentication using ssh](https://swcarpentry.github.io/git-novice/07-github/index.html)
 * [Reproducibility vs. Replicability: A Brief History of a Confused Terminology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5778115/)
