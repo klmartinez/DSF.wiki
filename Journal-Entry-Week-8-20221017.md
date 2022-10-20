@@ -22,3 +22,4 @@ For FOSS:
 
 Useful links:
 * [Setting up git authentication using ssh](https://swcarpentry.github.io/git-novice/07-github/index.html)
+* [Reproducibility vs. Replicability: A Brief History of a Confused Terminology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5778115/)
