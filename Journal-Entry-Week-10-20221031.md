@@ -16,3 +16,4 @@ For **Journal Club** on Monday we read and discussed [A Guide to Data Pipelines]
 * [mkdocs-materials](https://github.com/squidfunk/mkdocs-material)
 * [MkDocs](https://www.mkdocs.org/)
 * [Hugo](https://gohugo.io/)
+* [GitHub Organizations](https://docs.github.com/en/organizations)
