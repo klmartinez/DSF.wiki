@@ -7,3 +7,4 @@ This weeks FOSS links
 * [video recording](https://www.youtube.com/watch?v=QarsGgY3w50)
 * Note: [Reproducibility II: Containers](https://cyverse-learning-materials.github.io/foss/07_reproducibility_ii/)
 * [Introduction to Docker](https://cyverse-learning-materials.github.io/container-camp/docker/intro/)
+* [Reproducible Computational Environments Using Containers: Introduction to Docker](https://carpentries-incubator.github.io/docker-introduction/index.html)
