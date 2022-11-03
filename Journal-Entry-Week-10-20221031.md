@@ -13,3 +13,5 @@ For **Journal Club** on Monday we read and discussed [A Guide to Data Pipelines]
 
 **FOSS:**
 * [HackMd](https://hackmd.io/LDffjY5MRCWgGyNlmCXlEg?both)
+* [mkdocs-materials](https://github.com/squidfunk/mkdocs-material)
+* [MkDocs](https://www.mkdocs.org/)
