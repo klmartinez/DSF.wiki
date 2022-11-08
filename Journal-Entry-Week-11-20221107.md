@@ -2,3 +2,4 @@ DSF Journal Club: [Interactive data visualization based on conventional statisti
 
 Useful links:
 * [R/Pharma Conference, 2022](https://rinpharma.com/)
+* [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)
