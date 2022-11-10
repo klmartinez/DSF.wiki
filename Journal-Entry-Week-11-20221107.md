@@ -1,5 +1,25 @@
 DSF Journal Club: [Interactive data visualization based on conventional statistical findings for antihypertensive prescriptions using National Health Insurance claims data](https://www.sciencedirect.com/science/article/pii/S138650561830131X?via%3Dihub#fig0010)
 
+DSF Weekly Challenge: 
+
+The challenge is the following: **With the data visualization of your choosing, please write about each of the below items in your log for this week...**
+1. Who is the intended and unintended audience?
+2. Who collected, processed, and visualized the data? Was this information easy to find?
+3. Why was the data collected, processed, and visualized? Was this information easy to find?
+4. How was the data collected, processed, and visualized? Was this information easy to find?
+5. What is the focus? What is being left out?
+6. What assumptions are being made?
+7. What tone is being set by the aesthetics of this visualization?
+8. What established worldviews does this visualization support or challenge?
+9. What is the effect of using political/social borders (county, state, ethnicity, gender) to group the data?
+10. Does the visualization empower the audience?
+11. Have all steps been taken to increase benefit and reduce harm in producing and publishing this visualization?
+
+The is original link for the **animated** data visualization I have chosen can be found here:[U.S. COVID-19 Deaths by Vaccine Status](https://www.reddit.com/r/dataisbeautiful/comments/raxc31/oc_us_covid19_deaths_by_vaccine_status/). Below is a screenshot of this plot:
+![covid-death-screenshot](https://user-images.githubusercontent.com/48601430/201167799-2fd4f8d8-c858-42b8-b63a-e1069ffd9ee5.png)
+
+
+
 Useful links:
 * [R/Pharma Conference, 2022](https://rinpharma.com/)
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)
