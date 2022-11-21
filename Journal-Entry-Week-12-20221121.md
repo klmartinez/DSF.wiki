@@ -1,0 +1,1 @@
+For our Journal Club we were asked to review this resource: [Machine Learning Tutorial: A Step-by-Step Guide for Beginners](https://www.simplilearn.com/tutorials/machine-learning-tutorial)
