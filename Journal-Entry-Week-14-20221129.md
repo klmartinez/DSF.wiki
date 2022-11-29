@@ -1,0 +1,1 @@
+For this week's Tuesday lecture we are covering the topic of Deep Learning. 
