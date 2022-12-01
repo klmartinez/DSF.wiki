@@ -18,7 +18,7 @@ Zou, J., Huss, M., Abid, A., Mohammadi, P., Torkamani, A., & Telenti, A. (2019).
 Algorithms used: Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN), …
 Application: Predicting the sequence specificity of DNA- and RNA-binding proteins and of enhancer and cis-regulatory regions, methylation status, gene expression and control of splicing (Made up….)
 
-## Summary
+### Summary
 
 My training was in genetics, and my postdoc is specifically focused on the topic of pharmacogenomics so I focused my searches in these two categories. I have found that deep learning has already been used in pharmacogenomics including 1) the identification of novel regulatory variants located in noncoding domains of the genome and their function as applied to pharmacoepigenomics, 2) patient stratification from medical records, and 3) the mechanistic prediction of drug response, targets and their interactions. 
 
