@@ -2,5 +2,23 @@ For this week's Tuesday lecture we are covering the topic of Deep Learning: [Ove
 
 Commonly used python-based general deep learning libraries: TensorFlow & Pytorch
 
-**Useful links**:
+## Weekly Challenge
+
+### Instructions:
+DSF Weekly Challenge (11/30/2022) -Application of Neural Networks in Health Sciences.\
+
+Based on our notes of an [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms), you are asked to search for at least 3 research papers in your field of research that use some deep learning algorithm or list of them.
+Try using the keywords “deep learning” and your “research keys” in [Pubmed](https://pubmed.ncbi.nlm.nih.gov/), [Google Scholar](https://scholar.google.com/), or other of your choice.\
+
+Then write a short summary of this Challenge, include the citations to the 3-5 papers found, and the specific deep learning neural networks that they are using and what is the research question these algorithms are helping to respond.
+Question: How would deep learning neural networks would benefit your current research?
+
+Example:
+Zou, J., Huss, M., Abid, A., Mohammadi, P., Torkamani, A., & Telenti, A. (2019). A primer on deep learning in genomics. Nature genetics, 51(1), 12-18. ([URL link](https://www.nature.com/articles/s41588-018-0295-5))
+Algorithms used: Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN), …
+Application: Predicting the sequence specificity of DNA- and RNA-binding proteins and of enhancer and cis-regulatory regions, methylation status, gene expression and control of splicing (Made up….)
+
+## Summary
+
+## Useful links:
 * cool papers: [Deep learning: new computational modelling techniques for genomics](https://pubmed.ncbi.nlm.nih.gov/30971806/) & [Deep learning in pharmacogenomics: from gene regulation to patient stratification](https://pubmed.ncbi.nlm.nih.gov/30971806/)
