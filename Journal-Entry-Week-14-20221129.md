@@ -20,7 +20,7 @@ Application: Predicting the sequence specificity of DNA- and RNA-binding protein
 
 ## Summary
 
-**Publications:
+**Publications**:
 * Kalinin AA, Higgins GA, Reamaroon N, Soroushmehr S, Allyn-Feuer A, Dinov ID, Najarian K, Athey BD. Deep learning in pharmacogenomics: from gene regulation to patient stratification. Pharmacogenomics. 2018 May;19(7):629-650. doi: 10.2217/pgs-2018-0008. Epub 2018 Apr 26. PMID: 29697304; PMCID: PMC6022084. [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022084/)
 
 ## Useful links:
