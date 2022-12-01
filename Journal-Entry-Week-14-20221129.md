@@ -24,6 +24,7 @@ My training was in genetics, and my postdoc is specifically focused on the topic
 
 **Publications**:
 * Kalinin AA, Higgins GA, Reamaroon N, Soroushmehr S, Allyn-Feuer A, Dinov ID, Najarian K, Athey BD. Deep learning in pharmacogenomics: from gene regulation to patient stratification. Pharmacogenomics. 2018 May;19(7):629-650. doi: 10.2217/pgs-2018-0008. Epub 2018 Apr 26. PMID: 29697304; PMCID: PMC6022084. [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022084/)
+* Poirion OB, Jing Z, Chaudhary K, Huang S, Garmire LX. DeepProg: an ensemble of deep-learning and machine-learning models for prognosis prediction using multi-omics data. Genome Med. 2021 Jul 14;13(1):112. doi: 10.1186/s13073-021-00930-x. PMID: 34261540; PMCID: PMC8281595. [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281595/)
 
 ## Useful links:
 * cool papers: [Deep learning: new computational modelling techniques for genomics](https://pubmed.ncbi.nlm.nih.gov/30971806/) & [Deep learning in pharmacogenomics: from gene regulation to patient stratification](https://pubmed.ncbi.nlm.nih.gov/30971806/)
